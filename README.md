@@ -5,7 +5,7 @@
 
 # Power-outage recovery after earthquakes: analysis and agent-based model
 
-Code for the manuscript on modelling the recovery of power outages (statistical analysis of historical outages, an
+Code for the manuscript on modeling the recovery of power outages (statistical analysis of historical outages, an
 exponential decay model of blackout recovery, and an agent-based model (ABM) of repair crews applied to four
 earthquake events).
 
