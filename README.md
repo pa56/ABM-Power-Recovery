@@ -3,11 +3,9 @@
 - Kexun Li
 - Luis Ceferino
 
-# Power-outage recovery after earthquakes: analysis and agent-based model
+# Power-outage recovery after earthquakes: agent-based model
 
-Code for the manuscript on modeling the recovery of power outages (statistical analysis of historical outages, an
-exponential decay model of blackout recovery, and an agent-based model (ABM) of repair crews applied to four
-earthquake events).
+Code for the manuscript on modeling the recovery of power outages with an agent-based model (ABM) of repair crews.
 
 **The outage data are not part of this repository.** They were provided by the utility under a non-disclosure
 agreement and cannot be shared. The repository contains code and documentation only: no data, no per-outage
